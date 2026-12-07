@@ -1,11 +1,12 @@
 # Loc Lac City for Monster Hunter 3 Ultimate
 
-Loc Lac City from Monster Hunter Tri, brought into Monster Hunter 3 Ultimate on Cemu. It takes
-the place of Port Tanzia: go to the port the way you always do and you arrive in Loc Lac. It is not
-an exact 1:1 of the original Loc Lac, but that was part of the goal. Keep some of Tanzia alive and
-make it a fun and useful replacement with the npc customization.
+Loc Lac City from Monster Hunter Tri, brought into Monster Hunter 3 Ultimate on Cemu and on
+Cha-Cha (the PC port). It takes the place of Port Tanzia: go to the port the way you always do and
+you arrive in Loc Lac. It is not an exact 1:1 of the original Loc Lac, but that was part of the
+goal. Keep some of Tanzia alive and make it a fun and useful replacement with the npc customization.
 
-Version 0.2.0-beta. Works with the US, EU and Japanese versions.
+Version 0.2.1-beta. Works with the US, EU and Japanese versions. New in 0.2.1: the sandstorm now
+covers ultrawide screens, and the same zip works on Cha-Cha.
 
 [![Loc Lac City showcase on YouTube](https://img.youtube.com/vi/8axcP6V4mkg/maxresdefault.jpg)](https://youtu.be/8axcP6V4mkg)
 
@@ -44,7 +45,7 @@ pack off brings Port Tanzia back.
 
 ## Install
 
-1. Download `LocLacCity_0.2.0-beta.zip` from the Releases page. The same zip works for the US,
+1. Download `LocLacCity_0.2.1-beta.zip` from the Releases page. The same zip works for the US,
    EU and Japanese versions.
 2. In Cemu, open **File → Open Cemu folder**, then open the `graphicPacks` folder.
 3. Copy the `MH3U_LocLac` folder from the zip into `graphicPacks`. You should end up with
@@ -55,10 +56,25 @@ pack off brings Port Tanzia back.
    City**. Tick it.
 5. Start the game and head to Port Tanzia. You'll arrive in Loc Lac.
 
+### On Cha-Cha
+
+Cha-Cha (the PC port, from
+[MH3U Revival](https://github.com/Matt-Wood-23/mh3u-revival) or the
+[Cha-Cha MH3U Revival](https://github.com/Matt-Wood-23/Cha-Cha-MH3U-Revival) releases) has Loc Lac
+built in from v0.3.0-revival.6; it only needs the town's files from the same zip.
+
+1. Extract the zip into the `mods` folder in Cha-Cha's data folder, where `mods.ini` is. With the
+   MH3U Revival launcher that is `ChaCha\data\mods` (`ChaChaJP\data\mods` for the Japanese game).
+   You should end up with `mods\MH3U_LocLac\content\`.
+2. Start Cha-Cha. In **DLC → Mods** (also in your house), tick **Loc Lac City**. If it says its
+   files are missing, check the folder from step 1 and restart Cha-Cha.
+3. Head to Port Tanzia. Day and night and the sandstorm are on the in-game menu's **CFG** tab,
+   **Mods** page (offline, for example in the village), and change the next time you enter the city.
+
 ## Settings
 
-Choose these in the Graphic packs window when you tick the pack. If the game is already running,
-restart it after changing them.
+On Cemu, choose these in the Graphic packs window when you tick the pack. If the game is already
+running, restart it after changing them.
 
 | Setting | Choices |
 | --- | --- |
@@ -78,7 +94,8 @@ uses the pack.
 
 ## Updating and removing
 
-- **To update:** delete the old `MH3U_LocLac` folder first, then copy in the new one.
+- **To update:** delete the old `MH3U_LocLac` folder first, then copy in the new one (on Cha-Cha,
+  the one in `mods`).
 - **To remove:** untick the pack in the Graphic packs window, or delete the `MH3U_LocLac` folder.
   Port Tanzia comes back.
 - **Your save** keeps working either way: a save played with the pack loads fine without it.
@@ -88,7 +105,7 @@ uses the pack.
 - The room's furniture layout isn't saved. It resets the next time you play.
 - The City Greeter speaks English in every language. In the Japanese version his lines are
   wrapped to fit its narrower text box, so his conversations take a few more boxes.
-- Changing a setting needs a game restart.
+- On Cemu, changing a setting needs a game restart.
 
 ## Problems and feedback
 
@@ -112,7 +129,7 @@ lists four lines starting `Applying patch group 'MH3U_LocLac_`.
 
 **導入方法**
 
-1. Releases ページから `LocLacCity_0.2.0-beta.zip` をダウンロードします。
+1. Releases ページから `LocLacCity_0.2.1-beta.zip` をダウンロードします。
 2. Cemuで **File → Open Cemu folder** を開き、`graphicPacks` フォルダを開きます。
 3. zipの中の `MH3U_LocLac` フォルダを `graphicPacks` にコピーします。
    `graphicPacks/MH3U_LocLac/rules.txt` となるように置いてください。
@@ -124,6 +141,14 @@ lists four lines starting `Applying patch group 'MH3U_LocLac_`.
 
 - Day and night（昼と夜）: Hourly（トライと同じく1時間ごとに昼夜が切り替わります）、Half-hourly（毎時30分〜59分が夜）、Always day（常に昼）、Always night（常に夜）
 - Sandstorm（ジエン・モーラン襲来時の砂嵐）: Off / On
+
+**Cha-Cha（PC版）の場合**（v0.3.0-revival.6 以降）
+
+1. 同じzipを、Cha-Chaのデータフォルダ内の `mods` フォルダ（`mods.ini` がある場所）に展開します。
+   MH3U Revival のランチャーでは `ChaChaJP\data\mods` です。`mods\MH3U_LocLac\content\` となるように置いてください。
+2. Cha-Chaを起動し、家の「ダウンロードコンテンツ」（オンラインに接続すると表示されます）→ Mods で
+   「ロックラック」にチェックを入れます。
+3. 昼夜と砂嵐は、オフライン（村など）でメニューの CFG タブ → Mods で設定できます。次に街に入った時から反映されます。
 
 **ご注意**
 
